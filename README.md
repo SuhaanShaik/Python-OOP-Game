@@ -47,7 +47,7 @@ Python-OOP-Game/
 
 ## Architecture
 
-The project was eventually refactored from a single-file implementation into a semi-modular structure to improve readability and to clearly delineate the responsibilities of each component.
+The project was eventually changed from a single-file implementation into a semi-modular structure to improve readability and to clearly separate the responsibilities of each part.
 
 - **Achievement.py**: Defines all available achievements and the requirements for unlocking them
 - **Difficulty.py**: Stores difficulty settings, difficulty selection logic, and game parameters
